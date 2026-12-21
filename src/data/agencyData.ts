@@ -8,7 +8,7 @@ export const BRAND = {
   whatsappDisplay: '+234 915 234 9406',
   whatsappUrl: 'https://wa.me/2349152349406',
   fiverrUrl: 'https://www.fiverr.com/',
-  drivePortfolioUrl: 'https://drive.google.com/',
+  drivePortfolioUrl: 'https://drive.google.com/drive/folders/1TapDCgiPpvXYteM3zZ6phhTPS6mMZw88?usp=drive_link',
   copyright: '© 2026 Chris Agency',
 };
 

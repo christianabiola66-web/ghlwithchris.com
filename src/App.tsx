@@ -34,7 +34,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#FAFAF8] text-[#111418]">
-      <Header onBookCall={() => scrollToElement('schedule')} />
+      <Header />
       <main>
         <Hero onGetQuote={() => openContactChannelModal('Free Quote')} />
         <AboutAndProblems />
@@ -49,7 +49,6 @@ export default function App() {
         <WorkflowsAndStack />
         <ProcessPricingTestimonialsFAQ
           onSelectPlan={(plan) => openContactChannelModal(plan)}
-          onScrollToSchedule={() => scrollToElement('schedule')}
           onScrollToContact={() => openContactChannelModal('Free Quote')}
         />
         <ScheduleAndContact prefilledScope={prefilledScope} />

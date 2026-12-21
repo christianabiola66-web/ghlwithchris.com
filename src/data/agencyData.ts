@@ -7,7 +7,8 @@ export const BRAND = {
   email: 'christianabiola66@gmail.com',
   whatsappDisplay: '+234 915 234 9406',
   whatsappUrl: 'https://wa.me/2349152349406',
-  fiverrUrl: 'https://www.fiverr.com/',
+  fiverrUrl: 'https://www.fiverr.com/christianakano6/gohighlevel-landing-page-ghl-salesfunnel-gohighlevel-website?utm_medium=shared&utm_source=copy_link&utm_campaign=gig&utm_term=xXGvpW1',
+  calendlyUrl: 'https://calendly.com/christianabiola66',
   drivePortfolioUrl: 'https://drive.google.com/drive/folders/1TapDCgiPpvXYteM3zZ6phhTPS6mMZw88?usp=drive_link',
   copyright: '© 2026 Chris Agency',
 };
@@ -761,7 +762,7 @@ export const HIRE_OPTIONS = [
       'Prefer buyer protection, milestones and escrow? Order directly through my Fiverr gig — reviews, revisions and payments all handled by Fiverr.',
     cta: 'Hire me on Fiverr',
     actionType: 'external' as const,
-    href: 'https://www.fiverr.com/',
+    href: 'https://www.fiverr.com/christianakano6/gohighlevel-landing-page-ghl-salesfunnel-gohighlevel-website?utm_medium=shared&utm_source=copy_link&utm_campaign=gig&utm_term=xXGvpW1',
   },
   {
     id: 'direct',
@@ -780,8 +781,8 @@ export const HIRE_OPTIONS = [
     description:
       "Not sure what you need yet? Grab a free 30-minute slot and we'll scope the workflows, snapshots and funnels together.",
     cta: 'Pick a time',
-    actionType: 'scroll' as const,
-    href: '#schedule',
+    actionType: 'external' as const,
+    href: 'https://calendly.com/christianabiola66',
   },
 ];
 

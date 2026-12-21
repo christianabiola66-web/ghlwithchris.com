@@ -32,7 +32,12 @@ export function Footer() {
             >
               Fiverr
             </a>
-            <a href="#schedule" className="hover:text-white transition-colors">
+            <a
+              href={BRAND.calendlyUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-white transition-colors"
+            >
               Book a Call
             </a>
           </nav>

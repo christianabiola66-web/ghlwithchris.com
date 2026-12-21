@@ -227,6 +227,19 @@ export function ScheduleAndContact({ prefilledScope }: ScheduleAndContactProps) 
                   <span>{BRAND.location}</span>
                 </div>
               </div>
+
+              <div className="mt-8">
+                <a
+                  href={BRAND.calendlyUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-[#C88A2E] text-[#0C0F14] text-sm font-semibold hover:bg-[#D99B3D] transition-colors whitespace-nowrap"
+                >
+                  <Calendar className="w-4 h-4" />
+                  <span>Book a 30-min call on Calendly</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
             </div>
 
             <div className="lg:col-span-7 rounded-lg bg-[#141922] border border-white/15 p-6 sm:p-8">
@@ -244,12 +257,21 @@ export function ScheduleAndContact({ prefilledScope }: ScheduleAndContactProps) 
                   </p>
                   <div className="flex flex-wrap items-center gap-3 pt-2">
                     <a
+                      href={BRAND.calendlyUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-[#C88A2E] text-[#0C0F14] text-xs font-semibold hover:bg-[#D99B3D] transition-colors"
+                    >
+                      <Calendar className="w-4 h-4" />
+                      <span>Book on Calendly</span>
+                    </a>
+                    <a
                       href={`${BRAND.whatsappUrl}?text=${encodeURIComponent(
                         `Hi Chris, I just booked a 30-min discovery call for ${selectedDateLabel} at ${selectedSlot} (${selectedTimezone}). Name: ${callName}, Email: ${callEmail}.`
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-[#C88A2E] text-[#0C0F14] text-xs font-semibold hover:bg-[#D99B3D] transition-colors"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-white/20 text-xs font-semibold text-white hover:bg-white/5 transition-colors"
                     >
                       <MessageSquare className="w-4 h-4" />
                       <span>Confirm via WhatsApp</span>
@@ -428,7 +450,9 @@ export function ScheduleAndContact({ prefilledScope }: ScheduleAndContactProps) 
 
                 <div className="grid grid-cols-2 gap-3 pt-1">
                   <a
-                    href="#schedule"
+                    href={BRAND.calendlyUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-white border border-stone-200 text-xs font-semibold text-[#111418] hover:border-stone-400 transition-colors"
                   >
                     <Calendar className="w-3.5 h-3.5 text-[#9A6518]" />

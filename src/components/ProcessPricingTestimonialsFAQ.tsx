@@ -11,13 +11,11 @@ import {
 
 interface ProcessPricingTestimonialsFAQProps {
   onSelectPlan: (planName: string) => void;
-  onScrollToSchedule: () => void;
   onScrollToContact: () => void;
 }
 
 export function ProcessPricingTestimonialsFAQ({
   onSelectPlan,
-  onScrollToSchedule,
   onScrollToContact,
 }: ProcessPricingTestimonialsFAQProps) {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
@@ -219,17 +217,7 @@ export function ProcessPricingTestimonialsFAQ({
                     </p>
                   </div>
 
-                  {option.actionType === 'external' ? (
-                    <a
-                      href={option.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center justify-between px-4 py-3 rounded-md bg-white border border-stone-300 text-sm font-semibold text-[#111418] hover:border-[#111418] transition-colors"
-                    >
-                      <span>{option.cta}</span>
-                      <ArrowRight className="w-4 h-4" />
-                    </a>
-                  ) : option.actionType === 'modal' ? (
+                  {option.actionType === 'modal' ? (
                     <button
                       type="button"
                       onClick={() => onSelectPlan('Hire Now (Direct GHL Backend)')}
@@ -239,14 +227,19 @@ export function ProcessPricingTestimonialsFAQ({
                       <ArrowRight className="w-4 h-4" />
                     </button>
                   ) : (
-                    <button
-                      type="button"
-                      onClick={onScrollToSchedule}
-                      className="inline-flex items-center justify-between px-4 py-3 rounded-md bg-[#111418] text-sm font-semibold text-white hover:bg-[#232933] transition-colors cursor-pointer"
+                    <a
+                      href={option.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`inline-flex items-center justify-between px-4 py-3 rounded-md text-sm font-semibold transition-colors ${
+                        option.id === 'discovery'
+                          ? 'bg-[#111418] text-white hover:bg-[#232933]'
+                          : 'bg-white border border-stone-300 text-[#111418] hover:border-[#111418]'
+                      }`}
                     >
                       <span>{option.cta}</span>
                       <ArrowRight className="w-4 h-4" />
-                    </button>
+                    </a>
                   )}
                 </div>
               ))}

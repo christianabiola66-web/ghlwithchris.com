@@ -2,11 +2,7 @@ import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { BRAND, NAV_LINKS } from '../data/agencyData';
 
-interface HeaderProps {
-  onBookCall: () => void;
-}
-
-export function Header({ onBookCall }: HeaderProps) {
+export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -68,9 +64,10 @@ export function Header({ onBookCall }: HeaderProps) {
 
         {/* Zone 3: Primary action + mobile toggle */}
         <div className="flex items-center gap-3 shrink-0">
-          <button
-            type="button"
-            onClick={onBookCall}
+          <a
+            href={BRAND.calendlyUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className={`px-4 py-2 text-[13px] font-medium rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C88A2E] ${
               scrolled
                 ? 'bg-[#111418] text-white hover:bg-[#232933]'
@@ -78,7 +75,7 @@ export function Header({ onBookCall }: HeaderProps) {
             }`}
           >
             Book a Call
-          </button>
+          </a>
 
           <button
             type="button"
